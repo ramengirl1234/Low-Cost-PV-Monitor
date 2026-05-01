@@ -117,7 +117,7 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 
 **Option B — Clone with Git:**
 ```bash
-git clone https://github.com/yourusername/low-cost-pv-monitor.git
+git clone https://github.com/ramengirl1234/low-cost-pv-monitor.git
 ```
 
 ### Step 5 — Connect the ESP32-C3
